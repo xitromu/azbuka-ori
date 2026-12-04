@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d1c30">
+<meta name="description" content="Проморолик игры «Читаем с Ори» — вертикальная версия 720×1280 со звуком.">
+<title>Читаем с Ори — проморолик</title>
+<link rel="icon" href="../img/ori.png">
+<style>
+  :root{
+    --bg:#1d1c30; --text:#fff2df; --muted:#c9c3d8;
+    --mint:#a9e4d1; --cream:#ffe0b3; --card:#282440;
+  }
+  *{box-sizing:border-box}
+  html{color-scheme:dark}
+  body{
+    margin:0; min-height:100vh; display:flex; flex-direction:column;
+    background:var(--bg); color:var(--text);
+    font:17px/1.5 Nunito,'Trebuchet MS',system-ui,sans-serif;
+    background-image:
+      radial-gradient(ellipse at 15% 0,#62526d55,transparent 55%),
+      radial-gradient(ellipse at 90% 70%,#3b626333,transparent 50%);
+  }
+  a{color:var(--mint);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .top{display:flex;align-items:center;gap:10px;padding:16px 20px}
+  .top img{width:28px;height:28px;image-rendering:auto}
+  .top .brand{font-weight:700;letter-spacing:.02em}
+  .top .back{margin-left:auto;font-size:15px;color:var(--cream);opacity:.85}
+  main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:8px 16px 28px;text-align:center}
+  h1{font-size:clamp(22px,4.2vw,34px);margin:0;line-height:1.2}
+  .sub{margin:0;color:var(--muted);font-size:15px}
+  .frame{
+    background:#000;border-radius:18px;overflow:hidden;
+    box-shadow:0 18px 50px #0008, 0 0 0 1px #ffffff14;
+    max-width:100%;
+  }
+  video{
+    display:block; height:min(78vh,720px); width:auto; max-width:100%;
+    aspect-ratio:720/1280; background:#000;
+  }
+  .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:14px;color:var(--muted)}
+  .meta b{color:var(--text);font-weight:600}
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:4px}
+  .btn{
+    display:inline-block;padding:9px 16px;border-radius:999px;font-size:15px;font-weight:600;
+    background:#ffffff12;border:1px solid #ffffff24;color:var(--text);
+  }
+  .btn:hover{background:#ffffff1f;text-decoration:none}
+  .btn.primary{background:var(--mint);border-color:var(--mint);color:#1d2b26}
+  .btn.primary:hover{filter:brightness(1.05);background:var(--mint)}
+  footer{padding:14px 16px 22px;text-align:center;font-size:13px;color:#9d97af}
+  @media(max-width:480px){ video{height:auto;width:100%} }
+</style>
+</head>
+<body>
+<header class="top">
+  <img src="../img/ori.png" alt="">
+  <span class="brand">Читаем с Ори</span>
+  <a class="back" href="../">Играть →</a>
+</header>
+
+<main>
+  <h1>Проморолик «Читаем с Ори»</h1>
+  <p class="sub">Вертикальная версия для телефона · 720×1280 (9:16) · со звуком</p>
+
+  <div class="frame">
+    <video controls playsinline preload="metadata"
+           poster="poster-azbuka-ori-720p-vertical.jpg"
+           width="720" height="1280">
+      <source src="promo-azbuka-ori-720p-vertical.mp4" type="video/mp4">
+      Ваш браузер не умеет показывать видео. <a href="promo-azbuka-ori-720p-vertical.mp4">Скачать MP4</a>.
+    </video>
+  </div>
+
+  <div class="meta">
+    <span><b>14,6 с</b> · 30 fps</span>
+    <span>H.264 + AAC</span>
+    <span><b>6,1 МиБ</b></span>
+  </div>
+
+  <div class="links">
+    <a class="btn primary" href="../">Играть в «Читаем с Ори»</a>
+    <a class="btn" href="promo-azbuka-ori-720p-vertical.mp4" download>Скачать MP4</a>
+    <a class="btn" href="poster-azbuka-ori-720p-vertical.jpg" download>Постер</a>
+  </div>
+</main>
+
+<footer>Ролик и постер сделаны из материалов игры; лицензия ассетов — CC BY-NC-SA 4.0.</footer>
+</body>
+</html>

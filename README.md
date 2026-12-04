@@ -1,5 +1,19 @@
 # Читаем с Ори
 
+## Проморолик
+
+[![Проморолик «Читаем с Ори»: Ори с книгой на корабле, рядом Блип и Пуф](promo/poster-azbuka-ori-720p-vertical.jpg)](promo/promo-azbuka-ori-720p-vertical.mp4)
+
+Вертикальная версия для телефона — **720×1280 (9:16)**, 14.57 с, 30 fps, H.264 + AAC, со звуком.
+
+- Файл: [`promo/promo-azbuka-ori-720p-vertical.mp4`](promo/promo-azbuka-ori-720p-vertical.mp4) — 6,1 МиБ (6 439 763 байт)
+- Смотреть в браузере: https://github.com/xitromu/azbuka-ori/raw/master/promo/promo-azbuka-ori-720p-vertical.mp4
+- Постер превью: [`promo/poster-azbuka-ori-720p-vertical.jpg`](promo/poster-azbuka-ori-720p-vertical.jpg)
+
+Ролик и постер сделаны из материалов проекта; озвучка — синтезированная мелодия без сторонних записей. Распространяются под лицензией ассетов, CC BY-NC-SA 4.0, см. [LICENSE-ASSETS](LICENSE-ASSETS).
+
+---
+
 Бесплатная браузерная игра для детей 5–7 лет: от первых букв до самостоятельного чтения коротких историй. Ори, Блип, Пуф и Кувку путешествуют по восьми мирам.
 
 **Играть:** https://xitromu.github.io/azbuka-ori/
